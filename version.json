@@ -1,11 +1,11 @@
 {
-  "content": 5,
+  "content": 6,
   "min_apk": 5,
-  "notes": "Thử tự cập nhật",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c5/mhk-update.zip",
-  "zip_sha256": "c11eb63e02665549c7e41ce117583084150fde98103dc6c41a5520f0ad98507f",
-  "apk": 6,
-  "apk_name": "1.1.1",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c4/MHK-Bot.apk",
-  "apk_sha256": "52bafc55a4d3a66c81073ae92113646e14be6b6db37a8abe8857890688138d90"
+  "notes": "Tự cập nhật; Dũng Sấm có tuỳ chọn Đánh nhanh",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c6/mhk-update.zip",
+  "zip_sha256": "1998590a6bcc2c034dcfd2c4f9e643a6e1e33ea84c0f425087a66c3404528795",
+  "apk": 7,
+  "apk_name": "1.1.2",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c6/MHK-Bot.apk",
+  "apk_sha256": "014d4e975e14cd71bd971d8e0d30249cad92d299f0faef155ab90e7e199bd1ca"
 }
