@@ -1,0 +1,11 @@
+{
+  "content": 2,
+  "min_apk": 5,
+  "notes": "Tự cập nhật; Dũng Sấm có tuỳ chọn Đánh nhanh",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c2/mhk-update.zip",
+  "zip_sha256": "3ea4428591d1529276686a4cef3e48e7439fef785285f9ab10489f891e719be7",
+  "apk": 5,
+  "apk_name": "1.1.0",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c2/MHK-Bot.apk",
+  "apk_sha256": "35ea6538dbaf79250fa326dbff700f7047f958d278a4bd3a8f4efbe6fb29f673"
+}
