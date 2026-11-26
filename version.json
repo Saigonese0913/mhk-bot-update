@@ -1,11 +1,11 @@
 {
-  "content": 10,
+  "content": 11,
   "min_apk": 5,
-  "notes": "Tẩy huyệt: thêm T.Pháp",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c10/mhk-update.zip",
-  "zip_sha256": "84a7d43965143faae85a86aba59fd12a1c134a5b11fcec87e46a763ff715676f",
-  "apk": 9,
-  "apk_name": "1.2.1",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c10/MHK-Bot.apk",
-  "apk_sha256": "2f2093912e8b5ec34b867b0be48553821e6a8c0f4d2d4aa61a45b58db0d9cfe7"
+  "notes": "APK 1.2.2: hướng dẫn bật Trợ năng trên Android 13+",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c11/mhk-update.zip",
+  "zip_sha256": "f7c87fcbf98b92dbe7d321931552e27631240d5f3e88b4fdda64a157b01717f2",
+  "apk": 10,
+  "apk_name": "1.2.2",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c11/MHK-Bot.apk",
+  "apk_sha256": "eefb6c5956221b65e32e2c34f8ed05ca2bbd6ab1ef53bbfb140a713265f95088"
 }
