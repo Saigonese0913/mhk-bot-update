@@ -1,11 +1,11 @@
 {
-  "content": 8,
+  "content": 9,
   "min_apk": 5,
-  "notes": "Dũng Sấm: sửa chế độ không Đánh nhanh (bấm Bỏ qua trận đánh)",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c8/mhk-update.zip",
-  "zip_sha256": "0eacece80588b070f1e6ce7cb345a4b61be2b9fc78786bf7450f4e64d5fb1813",
-  "apk": 7,
-  "apk_name": "1.1.2",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c6/MHK-Bot.apk",
-  "apk_sha256": "014d4e975e14cd71bd971d8e0d30249cad92d299f0faef155ab90e7e199bd1ca"
+  "notes": "Thêm Tẩy huyệt",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c9/mhk-update.zip",
+  "zip_sha256": "0c02fee7ebe715037f86bef9f04126767c2fdad08229d3c5f50cdfed779b273d",
+  "apk": 8,
+  "apk_name": "1.2.0",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c9/MHK-Bot.apk",
+  "apk_sha256": "f29dbe1be2562944faee4c9e70ed16186f0195e45c80aec2b91f7c8444e94575"
 }
