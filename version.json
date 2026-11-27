@@ -1,11 +1,11 @@
 {
-  "content": 15,
+  "content": 16,
   "min_apk": 5,
-  "notes": "Thêm Chiêu hiền: chọn ô tướng + số mảnh, chờ nút xám sáng lại",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c15/mhk-update.zip",
-  "zip_sha256": "bce69911795b7b927806ec76e098392c57a3a07fc93577e467caf4ba482d5e92",
-  "apk": 11,
-  "apk_name": "1.3.0",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c15/MHK-Bot.apk",
-  "apk_sha256": "8cab025bcdb451f4c564c2cf1b054436cd21dc9cdf8b1611d271d2c66f346abf"
+  "notes": "Chiêu hiền + menu rộng hơn",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c16/mhk-update.zip",
+  "zip_sha256": "7d094f9efdf8a59c6375efd7afca28bbb2f6995d9fde8ff94d3824456ea995c2",
+  "apk": 12,
+  "apk_name": "1.3.1",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c16/MHK-Bot.apk",
+  "apk_sha256": "c9d10228bc6d20b35689d64357de43add060a400bcd473cfbec8dab518857ca5"
 }
