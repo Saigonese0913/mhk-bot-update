@@ -1,9 +1,9 @@
 {
-  "content": 11,
+  "content": 12,
   "min_apk": 5,
-  "notes": "APK 1.2.2: hướng dẫn bật Trợ năng trên Android 13+",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c11/mhk-update.zip",
-  "zip_sha256": "f7c87fcbf98b92dbe7d321931552e27631240d5f3e88b4fdda64a157b01717f2",
+  "notes": "Tẩy huyệt: đọc được Chính Xác, T.Pháp",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c12/mhk-update.zip",
+  "zip_sha256": "84464dc1c84cbd07a4657747ac2c082d287db771ef481a71d63aa32e810a4492",
   "apk": 10,
   "apk_name": "1.2.2",
   "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c11/MHK-Bot.apk",
