@@ -1,9 +1,9 @@
 {
-  "content": 13,
+  "content": 14,
   "min_apk": 5,
-  "notes": "Bot chờ game tải xong (vòng xoay đang tải) ở mọi tính năng",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c13/mhk-update.zip",
-  "zip_sha256": "86eef39499c79c757922af8e52ef7fafb32a9925e125261449f9de86ce9b84ce",
+  "notes": "Tẩy huyệt: đọc được Nội lực và Võ Lực",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c14/mhk-update.zip",
+  "zip_sha256": "3cb3c03615b2624fa09fe7042fa0bc8417c6217337947b48a17a9e1191c274f3",
   "apk": 10,
   "apk_name": "1.2.2",
   "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c11/MHK-Bot.apk",
