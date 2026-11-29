@@ -1,9 +1,9 @@
 {
-  "content": 19,
+  "content": 20,
   "min_apk": 5,
-  "notes": "Bạn đồng hành: chỉ bấm tiếp khi số cờ đã giảm (không còn xoay thừa), luôn dừng khi ra Tất cả đệ tử Giáp, chờ thêm mặc định 2,5 giây",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c19/mhk-update.zip",
-  "zip_sha256": "11cf91b9cd3095e7697496515272dc5933dc63ea69947218843bc38ba1df1acf",
+  "notes": "Bạn đồng hành: nhận ra ô Tất cả đệ tử Giáp bằng ảnh",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c20/mhk-update.zip",
+  "zip_sha256": "1aaa7e1a8535c6aefa5a272dfd42652d917dfa2633e6a298252cf6b45cac4353",
   "apk": 14,
   "apk_name": "1.4.1",
   "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c19/MHK-Bot.apk",
