@@ -1,11 +1,11 @@
 {
-  "content": 20,
+  "content": 21,
   "min_apk": 5,
-  "notes": "Bạn đồng hành: nhận ra ô Tất cả đệ tử Giáp bằng ảnh",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c20/mhk-update.zip",
-  "zip_sha256": "1aaa7e1a8535c6aefa5a272dfd42652d917dfa2633e6a298252cf6b45cac4353",
-  "apk": 14,
-  "apk_name": "1.4.1",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c19/MHK-Bot.apk",
-  "apk_sha256": "9af75562e7089fa14ec358d5394a449ffaf0b4f66c1067c9a25bf02805a97a9d"
+  "notes": "Mỗi lần bấm Bắt đầu, bot tự kiểm tra và tải bản mới; có APK mới thì nhắc cài trước khi chạy",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c21/mhk-update.zip",
+  "zip_sha256": "da5e79f9e30e8c184ed0753a1fedc4b04ac2f19ae18eae52c2042ef91bb2567d",
+  "apk": 15,
+  "apk_name": "1.4.2",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c21/MHK-Bot.apk",
+  "apk_sha256": "b1e1b2c22ea9c4998055a6e6fa3e698ecc950eda7ae715612e4a4735b75954c7"
 }
