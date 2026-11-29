@@ -1,11 +1,11 @@
 {
-  "content": 18,
+  "content": 19,
   "min_apk": 5,
-  "notes": "Thêm Bạn đồng hành; sửa bot bấm lệch trên điện thoại/tablet có tai thỏ, thanh điều hướng, thanh tác vụ; Android 14 chọn Toàn bộ màn hình",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c18/mhk-update.zip",
-  "zip_sha256": "7343280b497db05f3805cb23636076469d9d889b2b33b4834868820d2eb8d8fc",
-  "apk": 13,
-  "apk_name": "1.4.0",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c18/MHK-Bot.apk",
-  "apk_sha256": "a21cc45cbf35557170dfb18d42686969238ed877b170c9918d750ff8aac1da9d"
+  "notes": "Bạn đồng hành: chỉ bấm tiếp khi số cờ đã giảm (không còn xoay thừa), luôn dừng khi ra Tất cả đệ tử Giáp, chờ thêm mặc định 2,5 giây",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c19/mhk-update.zip",
+  "zip_sha256": "11cf91b9cd3095e7697496515272dc5933dc63ea69947218843bc38ba1df1acf",
+  "apk": 14,
+  "apk_name": "1.4.1",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c19/MHK-Bot.apk",
+  "apk_sha256": "9af75562e7089fa14ec358d5394a449ffaf0b4f66c1067c9a25bf02805a97a9d"
 }
