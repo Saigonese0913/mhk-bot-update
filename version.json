@@ -1,11 +1,11 @@
 {
-  "content": 21,
+  "content": 22,
   "min_apk": 5,
-  "notes": "Mỗi lần bấm Bắt đầu, bot tự kiểm tra và tải bản mới; có APK mới thì nhắc cài trước khi chạy",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c21/mhk-update.zip",
-  "zip_sha256": "da5e79f9e30e8c184ed0753a1fedc4b04ac2f19ae18eae52c2042ef91bb2567d",
-  "apk": 15,
-  "apk_name": "1.4.2",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c21/MHK-Bot.apk",
-  "apk_sha256": "b1e1b2c22ea9c4998055a6e6fa3e698ecc950eda7ae715612e4a4735b75954c7"
+  "notes": "Sửa bot không chạy trên tablet có thanh tác vụ, và tablet có tỉ lệ màn hình khác 16:9; Dũng Sấm bấm lại Huyết chiến nhanh hơn khi game bỏ qua",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c22/mhk-update.zip",
+  "zip_sha256": "5a774ef1edcf9319a76c90ab4f86d7a4d0f420fa9d4ec56bba687f315c7c3232",
+  "apk": 16,
+  "apk_name": "1.4.3",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c22/MHK-Bot.apk",
+  "apk_sha256": "e842913d43ff356a1aded60931caef8c0913b8fb2a45fd7f4d7fd205a4556fb5"
 }
