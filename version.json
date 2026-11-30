@@ -1,9 +1,9 @@
 {
-  "content": 22,
+  "content": 23,
   "min_apk": 5,
-  "notes": "Sửa bot không chạy trên tablet có thanh tác vụ, và tablet có tỉ lệ màn hình khác 16:9; Dũng Sấm bấm lại Huyết chiến nhanh hơn khi game bỏ qua",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c22/mhk-update.zip",
-  "zip_sha256": "5a774ef1edcf9319a76c90ab4f86d7a4d0f420fa9d4ec56bba687f315c7c3232",
+  "notes": "Sửa bot không chạy trên tablet có thanh trắng/thanh vuốt dưới game (OPPO Pad, ColorOS 16)",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c23/mhk-update.zip",
+  "zip_sha256": "c0adb0c33237950ad343a47ba5af737794c47482247730fd7b775fcc86e4e334",
   "apk": 16,
   "apk_name": "1.4.3",
   "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c22/MHK-Bot.apk",
