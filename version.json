@@ -1,11 +1,11 @@
 {
-  "content": 23,
+  "content": 24,
   "min_apk": 5,
-  "notes": "Sửa bot không chạy trên tablet có thanh trắng/thanh vuốt dưới game (OPPO Pad, ColorOS 16)",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c23/mhk-update.zip",
-  "zip_sha256": "c0adb0c33237950ad343a47ba5af737794c47482247730fd7b775fcc86e4e334",
-  "apk": 16,
-  "apk_name": "1.4.3",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c22/MHK-Bot.apk",
-  "apk_sha256": "e842913d43ff356a1aded60931caef8c0913b8fb2a45fd7f4d7fd205a4556fb5"
+  "notes": "APK 1.4.4: Tẩy huyệt cơ bản / tam trùng, menu mới gọn hơn, Vượt Ải tự đánh theo map Thường → Cao thủ → Tông sư, bỏ giới hạn số ải",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c24/mhk-update.zip",
+  "zip_sha256": "f2e3d1514ac43f8cfe59587cc65559f2c46dc650fc0e433988a4299f4c7c6acf",
+  "apk": 17,
+  "apk_name": "1.4.4",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c24/MHK-Bot.apk",
+  "apk_sha256": "b9f4570f2d31952bd70bacb77fe26433fe0749c3d43a686bb2b86767bef4b110"
 }
