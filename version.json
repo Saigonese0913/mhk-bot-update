@@ -1,11 +1,11 @@
 {
-  "content": 24,
+  "content": 25,
   "min_apk": 5,
-  "notes": "APK 1.4.4: Tẩy huyệt cơ bản / tam trùng, menu mới gọn hơn, Vượt Ải tự đánh theo map Thường → Cao thủ → Tông sư, bỏ giới hạn số ải",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c24/mhk-update.zip",
-  "zip_sha256": "f2e3d1514ac43f8cfe59587cc65559f2c46dc650fc0e433988a4299f4c7c6acf",
-  "apk": 17,
-  "apk_name": "1.4.4",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c24/MHK-Bot.apk",
-  "apk_sha256": "b9f4570f2d31952bd70bacb77fe26433fe0749c3d43a686bb2b86767bef4b110"
+  "notes": "APK 1.4.5: Dũng Sấm chọn đánh 9★ (Huyết chiến), 6★ (Lực chiến) hoặc 3★ (Phấn chiến)",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c25/mhk-update.zip",
+  "zip_sha256": "139f1c8152061c63363469cb3754e1fdf69a1cc148ddc1fb6e25d3359d587997",
+  "apk": 18,
+  "apk_name": "1.4.5",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c25/MHK-Bot.apk",
+  "apk_sha256": "ce2dacf52c68d0dc75f9bccfd4fce61d067ccff76f664ffcbadb250870655836"
 }
