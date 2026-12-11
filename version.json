@@ -1,11 +1,11 @@
 {
-  "content": 26,
+  "content": 27,
   "min_apk": 5,
-  "notes": "Sửa màn hình điện thoại có thanh vuốt trong suốt: bot không cắt mất phần game",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c26/mhk-update.zip",
-  "zip_sha256": "02a1f5c4dd1fa9a48667256999614a54017352d04f6561d92be8515a7d7fb43c",
-  "apk": 18,
-  "apk_name": "1.4.5",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c25/MHK-Bot.apk",
-  "apk_sha256": "ce2dacf52c68d0dc75f9bccfd4fce61d067ccff76f664ffcbadb250870655836"
+  "notes": "APK 1.5.0: cần key kích hoạt cho từng máy (có hạn dùng). Mở app, gửi Mã máy để nhận key.",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c27/mhk-update.zip",
+  "zip_sha256": "2c7f8cbedf8c88b00e7fb5849d7cd8a5db4c6f7dcda6618441e793f4c37995e5",
+  "apk": 19,
+  "apk_name": "1.5.0",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c27/MHK-Bot.apk",
+  "apk_sha256": "de73f82e74b851142c1f6b01bff231acaa02698d080b6344744c2a8b15337b3a"
 }
