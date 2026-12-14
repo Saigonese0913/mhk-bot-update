@@ -1,9 +1,9 @@
 {
-  "content": 28,
+  "content": 29,
   "min_apk": 5,
-  "notes": "APK 1.5.1: bot chỉ chạy khi đang mở game Hiệp Khách Ký",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c28/mhk-update.zip",
-  "zip_sha256": "a8f350a0f51a3bcdba1aef96978089505fd1588c629105b424c6c051b9dd4b07",
+  "notes": "Bot đang chạy tự dừng khi có APK mới, mở app để cài",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c29/mhk-update.zip",
+  "zip_sha256": "3552d9a79b1dd28382ce0476ea3bb3c0a1f24817b090ba61bbc49657e33e5225",
   "apk": 20,
   "apk_name": "1.5.1",
   "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c28/MHK-Bot.apk",
