@@ -1,11 +1,11 @@
 {
-  "content": 30,
-  "min_apk": 21,
-  "notes": "APK 1.5.2: bảo vệ code bot (mã hoá), bắt buộc cài",
-  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c30/mhk-update.bin",
-  "zip_sha256": "6c3c51e22fc425a14454b025caba818fa01af07287b4bc3132d2ac137b7d3bd9",
-  "apk": 21,
-  "apk_name": "1.5.2",
-  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c30/MHK-Bot.apk",
-  "apk_sha256": "d8f15a198ecc90303ed3c4547294c2de83f7c1b060b8d82d6a347dfc24efab5b"
+  "content": 31,
+  "min_apk": 22,
+  "notes": "APK 1.5.3: khoá theo chữ ký game, chặn bản game chép/ký lại; buộc cập nhật (min_apk 22)",
+  "zip_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c31/mhk-update.bin",
+  "zip_sha256": "b3ab794bdf2f4ad354cf8da1336214510d1310eef900edc3677f1919487393e1",
+  "apk": 22,
+  "apk_name": "1.5.3",
+  "apk_url": "https://github.com/Saigonese0913/mhk-bot-update/releases/download/c31/MHK-Bot.apk",
+  "apk_sha256": "d570df9dd5a890a13c9abcc4e30f73a6cfc86de67c244ee650792dbff83daa74"
 }
